@@ -24,6 +24,12 @@
     "section": "teaching"
   },
   {
+    "repo": "copysync",
+    "category": "daily-tools",
+    "status": "experimental",
+    "section": "daily-tools"
+  },
+  {
     "repo": "craft-anything",
     "category": "daily-tools",
     "status": "experimental",
