@@ -27,7 +27,7 @@
     "repo": "copysync",
     "category": "daily-tools",
     "status": "experimental",
-    "section": "daily-tools"
+    "section": "cross-platform"
   },
   {
     "repo": "craft-anything",
@@ -39,7 +39,7 @@
     "repo": "deskbox",
     "category": "daily-tools",
     "status": "experimental",
-    "section": "desktop"
+    "section": "windows"
   },
   {
     "repo": "ego-lite",
@@ -117,7 +117,7 @@
     "repo": "Windows-MCP",
     "category": "daily-tools",
     "status": "experimental",
-    "section": "desktop"
+    "section": "windows"
   },
   {
     "repo": "ziwei-doushu",

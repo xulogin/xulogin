@@ -1,6 +1,6 @@
 # xulogin 的项目地图
 
-公开项目按用途归类：遥感处理、论文写作、课堂教学与研究探索。
+公开项目按平台和用途归类：Mac / Windows / 跨平台工具、遥感处理、论文写作、课堂教学与研究探索。
 
 🔒 **[进入私人项目导航](https://github.com/xulogin/project-registry/blob/main/README.md)** · 登录有权限的 GitHub 账号后查看完整分类目录。
 
@@ -43,6 +43,19 @@
 
 ### 日常工具 / AI Skills
 
+#### 🪟 Windows 工具
+
+| 项目 | 一句话用途 | 状态 | 上游 |
+|---|---|---|---|
+| [deskbox](https://github.com/xulogin/deskbox) | 免费开源的 Windows 桌面整理工具，WinUI 3 小组件；本仓库为 Tianyu199509/DeskBox 的 Fork。 | 实验 | [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) |
+| [Windows-MCP](https://github.com/xulogin/Windows-MCP) | Windows 桌面操作 MCP 服务：截图、界面识别、鼠标键盘及文件操作；本仓库为 CursorTouch/Windows-MCP 的 Fork。 | 实验 | [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) |
+
+#### 🔗 跨平台（Mac / Windows / Linux）
+
+| 项目 | 一句话用途 | 状态 | 上游 |
+|---|---|---|---|
+| [copysync](https://github.com/xulogin/copysync) | 在 macOS、Windows、Linux 之间同步剪贴板和文件（优先直连、端到端加密）；本仓库为 baiyuze/pasteferry 的 Fork。 | 实验 | [baiyuze/pasteferry](https://github.com/baiyuze/pasteferry) |
+
 #### 📝 文献检索 / 论文写作
 
 | 项目 | 一句话用途 | 状态 | 上游 |
@@ -63,19 +76,16 @@
 | 项目 | 一句话用途 | 状态 | 上游 |
 |---|---|---|---|
 | [agent-desktop](https://github.com/xulogin/agent-desktop) | 给 AI Agent 用的桌面操作命令行（computer use）；本仓库为 vercel-labs/agent-desktop 的 Fork。 | 实验 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) |
-| [deskbox](https://github.com/xulogin/deskbox) | 免费开源的 Windows 桌面整理工具，WinUI 3 小组件；本仓库为 Tianyu199509/DeskBox 的 Fork。 | 实验 | [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) |
 | [ego-lite](https://github.com/xulogin/ego-lite) | 给 AI Agent 用的浏览器，共享已登录的浏览器状态做自动化；本仓库为 citrolabs/ego-lite 的 Fork。 | 实验 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) |
 | [genoffice](https://github.com/xulogin/genoffice) | 开源 AI 办公套件（文档、表格、演示、PDF、Markdown）与 genoffice 命令行；本仓库为 genspark-ai/genoffice 的 Fork。 | 实验 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) |
 | [prompt-spider-ui](https://github.com/xulogin/prompt-spider-ui) | Canvas 2D 机械蜘蛛可视化界面，可经 MCP 实时展示 Agent 的任务；本仓库为 Kirito14IT/prompt-spider-ui 的 Fork。 | 实验 | [Kirito14IT/prompt-spider-ui](https://github.com/Kirito14IT/prompt-spider-ui) |
 | [puppeteer](https://github.com/xulogin/puppeteer) | Chrome / Firefox 自动化的 JavaScript 库，本机 CDP 操作已登录浏览器靠它；本仓库为 puppeteer/puppeteer 的 Fork。 | 实验 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) |
 | [rea](https://github.com/xulogin/rea) | 用 Agent 做逆向分析，从应用行为到原生二进制；本仓库为 morluto/rea 的 Fork。 | 实验 | [morluto/rea](https://github.com/morluto/rea) |
-| [Windows-MCP](https://github.com/xulogin/Windows-MCP) | Windows 桌面操作 MCP 服务：截图、界面识别、鼠标键盘及文件操作；本仓库为 CursorTouch/Windows-MCP 的 Fork。 | 实验 | [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) |
 
 #### 🧰 综合工具 / AI Skills
 
 | 项目 | 一句话用途 | 状态 | 上游 |
 |---|---|---|---|
-| [copysync](https://github.com/xulogin/copysync) | 在 macOS、Windows、Linux 之间同步剪贴板和文件（优先直连、端到端加密）；本仓库为 baiyuze/pasteferry 的 Fork。 | 实验 | [baiyuze/pasteferry](https://github.com/baiyuze/pasteferry) |
 | [craft-anything](https://github.com/xulogin/craft-anything) | 拆解任意软件的工作原理、再做出自己的版本；本仓库为 storytold/craft-anything 的 Fork。 | 实验 | [storytold/craft-anything](https://github.com/storytold/craft-anything) |
 | [libretv](https://github.com/xulogin/libretv) | 一分钟搭建影视站，支持 Docker 等部署方式；本仓库为 LibreSpark/LibreTV 的 Fork。 | 实验 | [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) |
 | [scientific-agent-skills](https://github.com/xulogin/scientific-agent-skills) | 面向科研的 Agent Skills 合集（177 个 skill、100+ 科学数据库）；本仓库为 K-Dense-AI/scientific-agent-skills 的 Fork。 | 实验 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
