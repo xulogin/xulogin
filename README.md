@@ -87,6 +87,7 @@
 | 项目 | 一句话用途 | 状态 | 上游 |
 |---|---|---|---|
 | [craft-anything](https://github.com/xulogin/craft-anything) | 拆解任意软件的工作原理、再做出自己的版本；本仓库为 storytold/craft-anything 的 Fork。 | 实验 | [storytold/craft-anything](https://github.com/storytold/craft-anything) |
+| [kimi-k3-in-c](https://github.com/xulogin/kimi-k3-in-c) | 用可移植的 C99 在单个 CPU、约 8 GB 内存上跑万亿参数 Kimi K3 推理（不依赖 BLAS、框架和 GPU）；本仓库为 FareedKhan-dev/kimi-k3-in-c 的 Fork。 | 实验 | [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) |
 | [libretv](https://github.com/xulogin/libretv) | 一分钟搭建影视站，支持 Docker 等部署方式；本仓库为 LibreSpark/LibreTV 的 Fork。 | 实验 | [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) |
 | [scientific-agent-skills](https://github.com/xulogin/scientific-agent-skills) | 面向科研的 Agent Skills 合集（177 个 skill、100+ 科学数据库）；本仓库为 K-Dense-AI/scientific-agent-skills 的 Fork。 | 实验 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [sherlock](https://github.com/xulogin/sherlock) | 按用户名在数百个社交网站上查找账号的命令行工具；本仓库为 sherlock-project/sherlock 的 Fork。 | 实验 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) |

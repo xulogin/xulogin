@@ -54,6 +54,12 @@
     "section": "desktop"
   },
   {
+    "repo": "kimi-k3-in-c",
+    "category": "daily-tools",
+    "status": "experimental",
+    "section": "daily-tools"
+  },
+  {
     "repo": "libretv",
     "category": "daily-tools",
     "status": "experimental",
