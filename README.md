@@ -67,6 +67,7 @@
 | 项目 | 一句话用途 | 状态 | 上游 |
 |---|---|---|---|
 | [AI_Animation](https://github.com/xulogin/AI_Animation) | 生成炫酷 HTML 动画网页的提示词合集：动画效果、3D 可视化、PPT 风格演示、UI 美化（第 5 讲流程图流光、3D 轮播的参考）；本仓库为 Unclecheng-li/AI_Animation 的 Fork。 | 实验 | [Unclecheng-li/AI_Animation](https://github.com/Unclecheng-li/AI_Animation) |
+| [facefusion](https://github.com/xulogin/facefusion) | 开源的人脸替换与人脸增强工具（图片、视频换脸、表情调整、画质增强）；本仓库为 facefusion/facefusion 的 Fork。 | 实验 | [facefusion/facefusion](https://github.com/facefusion/facefusion) |
 | [neural-creator-dashboard](https://github.com/xulogin/neural-creator-dashboard) | 创作内容与笔记的神经网络可视化看板，支持作品、选题、草稿及双向链接，附 Agent Skill；本仓库为 luoluo-121/neural-creator-dashboard 的 Fork。 | 实验 | [luoluo-121/neural-creator-dashboard](https://github.com/luoluo-121/neural-creator-dashboard) |
 | [swarm-cursors](https://github.com/xulogin/swarm-cursors) | 一群多人协作式光标把网页重新「画」一遍的动画（第 5 讲「当场生成」开场用过）；本仓库为 DhvanilPatel/swarm-cursors 的 Fork。 | 实验 | [DhvanilPatel/swarm-cursors](https://github.com/DhvanilPatel/swarm-cursors) |
 | [Toonflow-app](https://github.com/xulogin/Toonflow-app) | 开源 AI 短剧、漫剧制作平台：剧本、分镜、角色场景资产、图像与视频生成；本仓库为 HBAI-Ltd/Toonflow-app 的 Fork。 | 实验 | [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) |

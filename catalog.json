@@ -48,6 +48,12 @@
     "section": "desktop"
   },
   {
+    "repo": "facefusion",
+    "category": "daily-tools",
+    "status": "experimental",
+    "section": "content"
+  },
+  {
     "repo": "genoffice",
     "category": "daily-tools",
     "status": "experimental",
