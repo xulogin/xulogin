@@ -96,6 +96,12 @@
     "section": "desktop"
   },
   {
+    "repo": "rattle",
+    "category": "daily-tools",
+    "status": "experimental",
+    "section": "daily-tools"
+  },
+  {
     "repo": "rea",
     "category": "daily-tools",
     "status": "experimental",
